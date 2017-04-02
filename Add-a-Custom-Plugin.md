@@ -1,4 +1,4 @@
-If you want to add an Plugin that is not already inlcuded, For Example from The [http://ckeditor.com/addons/plugins/all](Plugins Repository) you can do that by doing the following
+If you want to add an Plugin that is not already inlcuded, For Example from The [Plugins Repository](http://ckeditor.com/addons/plugins/all) you can do that by doing the following 
 
 ## Download and Install the Plugin
 1. Download The Plugin Zip File (if not already done)
